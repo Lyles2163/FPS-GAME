@@ -1,0 +1,4 @@
+Engine/** filter=lfs diff=lfs merge=lfs -text
+FPS/** filter=lfs diff=lfs merge=lfs -text
+Manifest_*.txt filter=lfs diff=lfs merge=lfs -text
+*.exe filter=lfs diff=lfs merge=lfs -text
